@@ -1,0 +1,8 @@
+{
+  "name": "Remix AIMS2",
+  "description": "Imported from GitHub: mdiftikhar7/AIMS2",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
